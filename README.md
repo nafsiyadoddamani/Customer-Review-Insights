@@ -244,8 +244,7 @@ BCA Final Year Student | Cybersecurity Enthusiast | Python & Web Development
 ### Connect With Me
 
 - GitHub: [@nafsiyadoddamani](https://github.com/nafsiyadoddamani)
-- LinkedIn:
-https://www.linkedin.com/in/nafsiya-doddamani-a76077423?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- LinkedIn:https://www.linkedin.com/in/nafsiya-doddamani-a76077423?utm_source=share_via&utm_content=profile&utm_medium=member_android
 ---
 
 ⭐ If you find this project interesting, consider giving this repository a star!
